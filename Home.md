@@ -33,7 +33,7 @@ Welcome to the Projeto-Engenharia-de-Software---Biblioteca-Virtual wiki!
 | Ações do Ator | Ações do Sistema |
 | :--- | :--- |
 | 1. O Leitor, com a obra aberta no visualizador, clica na opção "Adicionar comentário". | |
-| | 2. O sistema abre uma janela modal ou seção de texto solicitando ao Leitor que insira o seu comentário. |
+| | 2. O sistema abre uma janela solicitando ao Leitor que insira o seu comentário. |
 | 3. O Leitor escreve o texto desejado e pressiona o botão "Submeter comentário". | |
 | | 4. O sistema registra o comentário no banco de dados, associando-o à obra. |
 | | 5. O sistema volta ao passo 4 do fluxo principal (mantendo o leitor no visualizador para continuar a leitura). |
