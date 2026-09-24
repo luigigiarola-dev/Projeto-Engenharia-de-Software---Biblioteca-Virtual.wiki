@@ -12,7 +12,7 @@ O projeto **Biblioteca Virtual** consiste no desenvolvimento de um sistema de ge
 ### 👥 Integrantes do Grupo
 * **Luigi Arakaki Giarola** — RA: 10771372
 * **Enzo Gregorio Fiaschi** — RA: 10770107
-* *[Nome do Aluno 3]* — RA: *[Número]*
+* **Misael Abdias Nina Quispe** — RA: 10771398
 * *[Nome do Aluno 4]* — RA: *[Número]*
 
 ---
@@ -108,3 +108,41 @@ Abaixo é apresentado o diagrama geral de casos de uso do sistema, mapeando as i
 ***
 ***
 ***
+
+
+###Especificação de caso de uso (Misael Abdias; 10771398)
+
+| | |
+| :--- | :--- |
+| **Identificador** | UC03 |
+| **Nome** | Incluir Obra |
+| **Atores** | Bibliotecário |
+| **Sumário** | O sistema deve permitir que o bibliotecário adicione uma ou mais obras disponibilizando para a leitura. |
+| **Pré-condição** | O bibliotecário deve estar logado no sistema e colocar as informações da obra no catálogo. |
+| **Pós-condição** | A obra fica disponível para a manipulação desejada, tanto para o leitor quanto para o bibliotecário. |
+
+---
+
+### Fluxo Principal
+
+| Ações do Ator | Ações do Sistema |
+| :--- | :--- |
+| 1. O bibliotecário clica em adicionar obra. | |
+| | 2. O sistema vai exigir dados base da obra, nome, data, autor, distribuidora e gênero. |
+| | 3. O sistema, após verificar a validade dos dados, vai adicionar o livro a biblioteca. | 
+
+---
+
+### Fluxo Alternativo: Os dados são inválidos
+
+| Ações do Ator | Ações do Sistema |
+| :--- | :--- |
+| 1. O bibliotecário utiliza a data tempo a frente do dia atual ou o nome da obra repetida do mesmo autor. | |
+| | 2. O sistema impede a utilização dos dados e sugere cancelar a ação ou corrigir os dados. |
+| 3. O bibliotecário arruma os dados e conclui a ação ou desiste dela. | |
+
+
+***
+***
+***
+
