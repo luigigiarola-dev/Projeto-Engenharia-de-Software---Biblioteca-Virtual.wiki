@@ -5,7 +5,7 @@ Welcome to the Projeto-Engenharia-de-Software---Biblioteca-Virtual wiki!
 
 | | |
 | :--- | :--- |
-| **Identificador** | UC02 |
+| **Identificador** | UC01 |
 | **Nome** | Realizar leitura |
 | **Atores** | Leitor |
 | **Sumário** | O sistema deve permitir que um leitor acesse e leia o conteúdo digital de uma obra disponibilizada na biblioteca. |
