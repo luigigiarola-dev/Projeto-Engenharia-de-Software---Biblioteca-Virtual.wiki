@@ -37,3 +37,39 @@ Welcome to the Projeto-Engenharia-de-Software---Biblioteca-Virtual wiki!
 | 3. O Leitor escreve o texto desejado e pressiona o botão "Submeter comentário". | |
 | | 4. O sistema registra o comentário no banco de dados, associando-o à obra. |
 | | 5. O sistema volta ao passo 4 do fluxo principal (mantendo o leitor no visualizador para continuar a leitura). |
+
+
+### Especificação de caso de uso
+
+| | |
+| :--- | :--- |
+| *Identificador* | UC02 |
+| *Nome* | Excluir Obras |
+| *Atores* | Bibliotecário |
+| *Sumário* | O sistema deve permitir que um bibliotecário consiga excluir uma obra do sistema. |
+| *Pré-condição* | O Leitor deve ter pesquisado e selecionado uma obra (através do caso de uso "Consultar obras"). |
+| *Pós-condição* | A obra selecionada deve ser excluída. |
+
+---
+
+### Fluxo Principal
+
+| Ações do Ator | Ações do Sistema |
+| :--- | :--- |
+| 1. O Leitor clica no botão "Ler Obra" na página de detalhes da obra consultada. | |
+| | 2. O sistema verifica a disponibilidade do arquivo digital da obra selecionada. |
+| | 3. O sistema abre o visualizador de leitura e apresenta a primeira página da obra (ou a última página onde o leitor parou). |
+| 4. O bibliotecário interage com a interface (clica no botão de excluir obra). | |
+| | 5. O sistema atualiza o visualizador com a página sem a obra escolhida para ser excluída |
+| | 6. O sistema encerra o visualizador de consulta e retorna à tela inicial. O caso de uso é encerrado. |
+
+---
+
+### Fluxo exceção 
+
+| Ações do Ator | Ações do Sistema |
+| :--- | :--- |
+| 1. O bibliotecário, com a obra aberta no visualizador, clica na opção "excluir obra". | |
+| | 2. O sistema indica erro ao tentar processar a instrução. |
+| 3. O bibliotecário clica em um botão para ser redirecionado a tela inicial. | |
+| | 4. O sistema redireciona o bibliotecário a pagina inicial. |
