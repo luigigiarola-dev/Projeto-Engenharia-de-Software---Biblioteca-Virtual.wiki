@@ -39,7 +39,7 @@ Welcome to the Projeto-Engenharia-de-Software---Biblioteca-Virtual wiki!
 | | 5. O sistema volta ao passo 4 do fluxo principal (mantendo o leitor no visualizador para continuar a leitura). |
 
 
-### Especificação de caso de uso
+### Especificação de caso de uso (Enzo Gregorio Fiaschi; 10770107)
 
 | | |
 | :--- | :--- |
