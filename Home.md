@@ -1,2 +1,39 @@
 Welcome to the Projeto-Engenharia-de-Software---Biblioteca-Virtual wiki!
 <img width="740" height="718" alt="image" src="https://github.com/user-attachments/assets/5912603d-3a37-4a3d-867c-b15a55e624a0" />
+
+### Especificação de caso de uso
+
+| | |
+| :--- | :--- |
+| **Identificador** | UC02 |
+| **Nome** | Realizar leitura |
+| **Atores** | Leitor |
+| **Sumário** | O sistema deve permitir que um leitor acesse e leia o conteúdo digital de uma obra disponibilizada na biblioteca. |
+| **Pré-condição** | O Leitor deve ter pesquisado e selecionado uma obra (através do caso de uso "Consultar obras"). |
+| **Pós-condição** | O conteúdo da obra é apresentado ao leitor na tela para visualização e interação. |
+
+---
+
+### Fluxo Principal
+
+| Ações do Ator | Ações do Sistema |
+| :--- | :--- |
+| 1. O Leitor clica no botão "Ler Obra" na página de detalhes da obra consultada. | |
+| | 2. O sistema verifica a disponibilidade do arquivo digital da obra selecionada. |
+| | 3. O sistema abre o visualizador de leitura e apresenta a primeira página da obra (ou a última página onde o leitor parou). |
+| 4. O Leitor interage com a interface (clica para avançar ou recuar as páginas). | |
+| | 5. O sistema atualiza o visualizador com a página correspondente solicitada. |
+| 6. O Leitor clica no botão para "Sair" ou "Fechar" a leitura. | |
+| | 7. O sistema encerra o visualizador de leitura e retorna à tela de consulta. O caso de uso é encerrado. |
+
+---
+
+### Fluxo Alternativo: A opção selecionada é "Adicionar comentários"
+
+| Ações do Ator | Ações do Sistema |
+| :--- | :--- |
+| 1. O Leitor, com a obra aberta no visualizador, clica na opção "Adicionar comentário". | |
+| | 2. O sistema abre uma janela modal ou seção de texto solicitando ao Leitor que insira o seu comentário. |
+| 3. O Leitor escreve o texto desejado e pressiona o botão "Submeter comentário". | |
+| | 4. O sistema registra o comentário no banco de dados, associando-o à obra. |
+| | 5. O sistema volta ao passo 4 do fluxo principal (mantendo o leitor no visualizador para continuar a leitura). |
