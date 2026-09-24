@@ -1,6 +1,31 @@
-Welcome to the Projeto-Engenharia-de-Software---Biblioteca-Virtual wiki!
-<img width="740" height="718" alt="image" src="https://github.com/user-attachments/assets/5912603d-3a37-4a3d-867c-b15a55e624a0" />
+# 📚 Projeto Biblioteca Virtual — Wiki do Sistema
 
+> **Disciplina:** Engenharia de Software  
+> **Entrega:** TG1 — Modelo de Casos de Uso (Diagrama e Especificações)
+
+---
+
+## 📌 Apresentação do Projeto
+
+O projeto **Biblioteca Virtual** consiste no desenvolvimento de um sistema de gerenciamento e consulta de acervos digitais. O objetivo principal é democratizar o acesso remoto a obras literárias, académicas e de pesquisa para utilizadores globais, além de oferecer ferramentas avançadas de interação, tais como resumos e geração de questionários através de Inteligência Artificial.
+
+### 👥 Integrantes do Grupo
+* **Luigi Arakaki Giarola** — RA: 10771372
+* **Enzo Gregorio Fiaschi** — RA: 10770107
+* *[Nome do Aluno 3]* — RA: *[Número]*
+* *[Nome do Aluno 4]* — RA: *[Número]*
+
+---
+
+## 🗺️ Diagrama de Casos de Uso (Geral)
+
+Abaixo é apresentado o diagrama geral de casos de uso do sistema, mapeando as interações entre os atores **Leitor** e **Bibliotecário** com os respetivos módulos da plataforma.
+
+<img width="740" height="718" alt="Diagrama de Casos de Uso - Biblioteca Virtual" src="https://github.com/user-attachments/assets/5912603d-3a37-4a3d-867c-b15a55e624a0" />
+
+---
+
+## 📝 Especificações dos Casos de Uso
 ### Especificação de caso de uso (Luigi Arakaki Giarola; 10771372)
 
 | | |
