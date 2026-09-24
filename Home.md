@@ -13,7 +13,8 @@ O projeto **Biblioteca Virtual** consiste no desenvolvimento de um sistema de ge
 * **Luigi Arakaki Giarola** — RA: 10771372
 * **Enzo Gregorio Fiaschi** — RA: 10770107
 * **Misael Abdias Nina Quispe** — RA: 10771398
-* *[Nome do Aluno 4]* — RA: *[Número]*
+* **André Elias Lemos Caputo** — RA: 10414551
+* **** — RA: 
 
 ---
 
@@ -146,3 +147,35 @@ Abaixo é apresentado o diagrama geral de casos de uso do sistema, mapeando as i
 ***
 ***
 
+### Especificação de caso de uso (André Elias; RA: 10414551)
+
+| | |
+| :--- | :--- |
+| **Identificador** | UC04 |
+| **Nome** | Resumir obras com IA |
+| **Atores** | Leitor |
+| **Sumário** | O sistema deve permitir que o leitor, com um livro escolhido, possa gerar um resumo com uma IA integrada ao sistema. |
+| **Pré-condição** | O Leitor deve ter pesquisado e selecionado uma obra (através do caso de uso "Consultar obras"). |
+| **Pós-condição** | O resumo do conteúdo da obra é apresentado ao leitor na tela para visualização e interação. |
+
+---
+
+### Fluxo Principal
+
+| Ações do Ator | Ações do Sistema |
+| :--- | :--- |
+| 1. O Leitor clica no botão "Resumir com IA" na página de interações da obra consultada. | |
+| | 2. O sistema transfere o conteúdo da obra para a IA e pede-a para resumir. |
+| | 3. O sistema retorna para o usuário a resposta da IA. |
+
+---
+
+### Fluxo Alternativo: 
+
+### Fluxo de Exceção: A IA está indisponível no momento.
+
+| Ações do Ator | Ações do Sistema |
+| :--- | :--- |
+| 1. O Leitor clica no botão "Resumir com IA" na página de interações da obra consultada. | |
+| | 2. O sistema transfere o conteúdo da obra para a IA e pede-a para resumir. |
+| | 3. O sistema indica erro ao tentar processar a instrução. |
