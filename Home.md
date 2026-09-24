@@ -9,7 +9,7 @@ Welcome to the Projeto-Engenharia-de-Software---Biblioteca-Virtual wiki!
 | **Nome** | Realizar leitura |
 | **Atores** | Leitor |
 | **Sumário** | O sistema deve permitir que um leitor acesse e leia o conteúdo digital de uma obra disponibilizada na biblioteca. |
-| **Pré-condição** | O Leitor deve ter pesquisado e selecionado uma obra (através do caso de uso "Consultar obras"). |
+| **Pré-condição** | O bibliotecário deve ter pesquisado e selecionado uma obra (através do caso de uso "Consultar obras"). |
 | **Pós-condição** | O conteúdo da obra é apresentado ao leitor na tela para visualização e interação. |
 
 ---
