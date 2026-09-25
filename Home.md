@@ -14,7 +14,7 @@ O projeto **Biblioteca Virtual** consiste no desenvolvimento de um sistema de ge
 * **Enzo Gregorio Fiaschi** — RA: 10770107
 * **Misael Abdias Nina Quispe** — RA: 10771398
 * **André Elias Lemos Caputo** — RA: 10414551
-* **** — RA: 
+* **Murillo Comin da Silva** — RA:  10755739
 
 ---
 
@@ -179,3 +179,54 @@ Abaixo é apresentado o diagrama geral de casos de uso do sistema, mapeando as i
 | 1. O Leitor clica no botão "Resumir com IA" na página de interações da obra consultada. | |
 | | 2. O sistema transfere o conteúdo da obra para a IA e pede-a para resumir. |
 | | 3. O sistema indica erro ao tentar processar a instrução. |
+
+
+***
+***
+***
+
+### Especificação de caso de uso (Murillo Comin; RA: 10755739)
+
+| | |
+| :--- | :--- |
+| **Identificador** | UC05 |
+| **Nome** | Consultar obras |
+| **Atores** | Leitor, Bibliotecário |
+| **Sumário** | O sistema deve permitir que o Leitor ou o Bibliotecário pesquisem e visualizem as obras cadastradas na biblioteca virtual, a partir de critérios de busca informados. |
+| **Pré-condição** | O ator (Leitor ou Bibliotecário) deve estar autenticado no sistema. |
+| **Pós-condição** | As obras correspondentes aos critérios de busca são exibidas ao ator, permitindo a seleção de uma delas para prosseguir com o caso de uso. |
+
+---
+
+### Fluxo Principal
+
+| Ações do Ator | Ações do Sistema |
+| :--- | :--- |
+| 1. O ator acessa a tela de consulta de obras e informa um critério de busca (título, autor, gênero ou palavra-chave). | |
+| | 2. O sistema valida os dados informados. |
+| | 3. O sistema consulta a base de dados em busca de obras que correspondam ao critério informado. |
+| | 4. O sistema exibe a lista de obras encontradas, com informações resumidas (capa, título, autor e disponibilidade). |
+| 5. O ator seleciona uma obra da lista exibida. | |
+| | 6. O sistema apresenta a página de detalhes da obra selecionada (sinopse, autor, gênero, avaliações e ações disponíveis conforme o perfil do ator). O caso de uso é encerrado, retornando o controle ao fluxo do caso de uso que o incluiu. |
+
+---
+
+### Fluxo Alternativo: Nenhuma obra encontrada
+
+| Ações do Ator | Ações do Sistema |
+| :--- | :--- |
+| 1. O sistema, ao executar a busca (passo 3 do fluxo principal), não encontra nenhuma obra correspondente ao critério informado. | |
+| | 2. O sistema exibe uma mensagem informando que nenhum resultado foi encontrado e sugere ao ator alterar os termos da busca. |
+| 3. O ator informa um novo critério de busca. | |
+| | 4. O sistema retorna ao passo 2 do fluxo principal. |
+
+---
+
+### Fluxo Alternativo: Aplicar filtros de busca
+
+| Ações do Ator | Ações do Sistema |
+| :--- | :--- |
+| 1. O ator, na tela de resultados, clica na opção "Filtrar" e seleciona critérios adicionais (gênero, idioma, ano de publicação ou disponibilidade). | |
+| | 2. O sistema aplica os filtros selecionados sobre a lista de resultados já obtida. |
+| | 3. O sistema atualiza a exibição da lista de obras conforme os filtros aplicados. |
+| | 4. O sistema volta ao passo 4 do fluxo principal (mantendo o ator na tela de resultados filtrados). |
