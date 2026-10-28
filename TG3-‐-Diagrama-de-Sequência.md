@@ -50,6 +50,8 @@ Este diagrama mostra a troca de mensagens entre o Leitor e os objetos do sistema
 - **loop:** enquanto o leitor estiver lendo, ele pode navegar entre as páginas (passos 6 e 7).
 - **opt:** o comentário só acontece se o Leitor escolher "Adicionar comentário".
 
+
+
 # Diagrama de Sequência - UC02: Excluir Obras
 
 ## 1. Descrição
@@ -58,7 +60,7 @@ Este diagrama mostra a troca de mensagens entre o Bibliotecário e os componente
 
 ## 2. Diagrama
 
-<img width="1100" alt="Diagrama de Sequência - UC02 Excluir Obras" src="COLE_AQUI_O_LINK_GERADO" />
+<img width="1195" height="1006" alt="UC02_Excluir_Obras drawio" src="https://github.com/user-attachments/assets/1d7ab87b-6c48-4522-a17a-83f77eecf855" />
 
 ## 3. Participantes
 
