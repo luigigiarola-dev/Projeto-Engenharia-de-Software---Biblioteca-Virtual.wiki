@@ -134,7 +134,7 @@ Abaixo é apresentado o diagrama geral de casos de uso do sistema, mapeando as i
 
 ---
 
-### Fluxo Alternativo: Os dados são inválidos
+### Fluxo de exceção: Os dados são inválidos
 
 | Ações do Ator | Ações do Sistema |
 | :--- | :--- |
