@@ -6,7 +6,7 @@ Este documento apresenta a **modelagem de domínio** do projeto **Biblioteca Vir
 
 ## 2. Diagrama de domínio
 
-<img width="1000" alt="Modelo de Domínio - Biblioteca Virtual" src="[modelo_dominio_biblioteca.drawio](https://github.com/user-attachments/files/34105282/modelo_dominio_biblioteca.drawio)" />
+<img width="997" height="677" alt="modelo_dominio_biblioteca" src="https://github.com/user-attachments/assets/9b099069-a831-4303-9fda-bcad0d2041e4" />
 
 ## 3. Entidades e atributos
 
