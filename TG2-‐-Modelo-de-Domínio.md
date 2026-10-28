@@ -6,8 +6,7 @@ Este documento apresenta a modelagem de domínio do projeto **Biblioteca Virtual
 
 ## 2. Diagrama de domínio
 
-<!-- Arraste o PNG exportado do draw.io para cá. O GitHub vai gerar a tag <img> automaticamente. -->
-<img width="1000" alt="Modelo de Domínio - Biblioteca Virtual" src="<img width="2202" height="1786" alt="sequencia_UC01_realizar_leitura drawio" src="https://github.com/user-attachments/assets/79d5b372-f278-4549-8280-06be0b9669b2" />" />
+<img width="1000" alt="Modelo de Domínio - Biblioteca Virtual" src="<img width="1101" height="893" alt="sequencia_UC01_realizar_leitura drawio (1)" src="https://github.com/user-attachments/assets/3fb03362-4e9d-4897-a702-3842416e1007/>"
 
 ## 3. Classes
 
