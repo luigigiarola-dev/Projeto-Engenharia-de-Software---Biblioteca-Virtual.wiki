@@ -111,7 +111,7 @@ Abaixo é apresentado o diagrama geral de casos de uso do sistema, mapeando as i
 ***
 
 
-###Especificação de caso de uso (Misael Abdias; 10771398)
+### Especificação de caso de uso (Misael Abdias; 10771398)
 
 | | |
 | :--- | :--- |
