@@ -1,4 +1,5 @@
 # Diagrama de Sequência - UC01: Realizar leitura
+### (Luigi Arakaki Giarola; 10771372)
 
 ## 1. Descrição
 
@@ -53,6 +54,7 @@ Este diagrama mostra a troca de mensagens entre o Leitor e os objetos do sistema
 
 
 # Diagrama de Sequência - UC02: Excluir Obras
+### (Enzo Gregorio Fiaschi; 10770107)
 
 ## 1. Descrição
 
@@ -112,6 +114,7 @@ Este diagrama mostra a troca de mensagens entre o Bibliotecário e os componente
 - **alt:** representa os dois caminhos possíveis após a verificação (passo 6). Ou a obra é encontrada e excluída (passos 7 a 9), ou ocorre um erro e a obra permanece no acervo (passos 7' a 9').
 
 # Diagrama de Sequência - UC03: Incluir Obra
+### (Misael Abdias; 10771398)
 
 ## 1. Descrição
 
@@ -143,6 +146,7 @@ Este diagrama mostra a troca de mensagens entre o Bibliotecário e a tela do sis
 - O fluxo alternativo "Os dados são inválidos" (data futura ou obra repetida do mesmo autor) não está representado neste diagrama.
 
 # Diagrama de Sequência - UC04: Resumir obras com IA
+### (André Elias; RA: 10414551)
 
 ## 1. Descrição
 
@@ -177,3 +181,7 @@ A obra deve ter sido previamente pesquisada e selecionada pelo Leitor por meio d
 
 - O diagrama representa o **fluxo principal** do UC04.
 - O fluxo de exceção "A IA está indisponível no momento" não está representado neste diagrama.
+
+
+# Diagrama de Sequência - UC05: Consultar obras
+### (Murillo Comin; RA: 10755739)
