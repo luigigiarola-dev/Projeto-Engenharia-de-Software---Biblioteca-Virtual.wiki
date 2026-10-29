@@ -110,3 +110,70 @@ Este diagrama mostra a troca de mensagens entre o Bibliotecário e os componente
 ## 5. Fragmentos
 
 - **alt:** representa os dois caminhos possíveis após a verificação (passo 6). Ou a obra é encontrada e excluída (passos 7 a 9), ou ocorre um erro e a obra permanece no acervo (passos 7' a 9').
+
+# Diagrama de Sequência - UC03: Incluir Obra
+
+## 1. Descrição
+
+Este diagrama mostra a troca de mensagens entre o Bibliotecário e a tela do sistema durante o caso de uso **UC03 - Incluir Obra**, no qual o bibliotecário adiciona uma obra ao acervo informando os dados exigidos.
+
+## 2. Diagrama
+
+<img width="338" height="403" alt="UC03_Incluir_Obra" src="https://github.com/user-attachments/assets/b36913c7-c98d-4acf-b3c4-b6a5df0230fb" />
+
+## 3. Participantes
+
+| Participante | Papel |
+| :--- | :--- |
+| **bibliotecário** | Ator que cadastra a nova obra no acervo. |
+| **:telaChamado** | Tela com a qual o bibliotecário interage para adicionar a obra e preencher seus dados. |
+
+## 4. Mensagens
+
+| Nº | Mensagem | Descrição |
+| :--- | :--- | :--- |
+| 1 | `adicionarObra` | O Bibliotecário clica em "Adicionar obra". |
+| 2 | `exigirDados` | O sistema solicita os dados base da obra (nome, data, autor, distribuidora e gênero). |
+| 3 | `preencherDados` | O Bibliotecário informa os dados da obra. |
+| 4 | `finalizado` | O sistema valida os dados e confirma a inclusão da obra no acervo. |
+
+## 5. Observações
+
+- O diagrama representa o **fluxo principal** do UC03.
+- O fluxo alternativo "Os dados são inválidos" (data futura ou obra repetida do mesmo autor) não está representado neste diagrama.
+
+# Diagrama de Sequência - UC04: Resumir obras com IA
+
+## 1. Descrição
+
+Este diagrama mostra a troca de mensagens entre o Leitor, o Sistema e o Serviço de IA durante o caso de uso **UC04 - Resumir obras com IA**, no qual o leitor gera o resumo de uma obra previamente selecionada.
+
+## 2. Diagrama
+
+<img width="632" height="492" alt="UC04_Consultar_Obra" src="https://github.com/user-attachments/assets/d49ad323-cb24-4279-9873-d0bacb4ebcb0" />
+
+## 3. Pré-condição
+
+A obra deve ter sido previamente pesquisada e selecionada pelo Leitor por meio do caso de uso **"Consultar obras"**.
+
+## 4. Participantes
+
+| Participante | Papel |
+| :--- | :--- |
+| **Leitor** | Ator que solicita o resumo da obra. |
+| **Sistema** | Recebe o pedido, envia o conteúdo da obra para a IA e apresenta o resultado. |
+| **Serviço de IA** | Serviço de inteligência artificial integrado ao sistema, responsável por gerar o resumo. |
+
+## 5. Mensagens
+
+| Nº | Mensagem | Descrição |
+| :--- | :--- | :--- |
+| 1 | Clica no botão "Resumir com IA" | O Leitor aciona a geração do resumo na página de interações da obra. |
+| 2 | Transfere o texto da obra e solicita um resumo | O Sistema envia o conteúdo da obra ao Serviço de IA. |
+| 3 | Retorna o resumo | O Serviço de IA devolve o resumo gerado ao Sistema. |
+| 4 | Apresenta o resumo na tela e permite interação | O Sistema exibe o resumo ao Leitor. |
+
+## 6. Observações
+
+- O diagrama representa o **fluxo principal** do UC04.
+- O fluxo de exceção "A IA está indisponível no momento" não está representado neste diagrama.
