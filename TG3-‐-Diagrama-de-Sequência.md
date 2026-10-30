@@ -185,3 +185,57 @@ A obra deve ter sido previamente pesquisada e selecionada pelo Leitor por meio d
 
 # Diagrama de Sequência - UC05: Consultar obras
 ### (Murillo Comin; RA: 10755739)
+
+## 1. Descrição
+Este diagrama mostra a troca de mensagens entre o Leitor, o Bibliotecário e os objetos do sistema durante o caso de uso UC05 — Consultar obras, incluindo os fluxos alternativos "Nenhuma obra encontrada" e "Aplicar filtros".
+
+##2. Diagrama
+
+<img width="672" height="1103" alt="Diagrama" src="https://github.com/user-attachments/assets/2ebb5cb2-8557-452e-b287-912685683091" />
+
+## 3. Participantes
+
+| Participante | Papel |
+| :--- | :--- |
+| **: Leitor** | Ator que pesquisa e consulta as obras. |
+| **:Bibliotecário** | Ator que também pode pesquisar e consultar obras. |
+| **:telaConsultaObras** | Tela responsável por receber os critérios e apresentar os resultados. |
+| **:Obra** | Entidade responsável por fornecer as obras cadastradas e seus detalhes. |
+
+## 4. Mensagens
+
+### Fluxo principal
+
+| Nº | Mensagem | Descrição |
+| :--- | :--- | :--- |
+| 1 | `consultarObras()` | O ator acessa a consulta de obras. |
+| 2 | `informarCriterioBusca(criterio)` | Informa título, autor, gênero ou palavra-chave. |
+| 3 | `pesquisarObras(criterio)` | A tela solicita a pesquisa das obras. |
+| 4 | `abrirVisualizador(obra)` | A tela abre o visualizador de leitura. |
+| 5 | `resultadosBusca` | A entidade retorna as obras encontradas. |
+| 6 | `exibirListaObras()` | O sistema apresenta a lista de obras. |
+| 7 | `selecionarObra()` | O ator escolhe uma obra. |
+| 8 | `consultarDetalhes()` | O sistema solicita os detalhes da obra. |
+| 9 | `detalhesObra` | A entidade retorna os detalhes. |
+| 10 | `exibirDetalhesObra()` | O sistema apresenta a página de detalhes |
+
+### Fluxo alternativo: Nenhuma obra encontrada
+
+| Nº | Mensagem | Descrição |
+| :--- | :--- | :--- |
+| 11 | `mensagemSemResultados` | O sistema informa que nenhuma obra foi encontrada. |
+| 12 | `informarNovoCriterio()` | O ator informa um novo critério de busca. |
+
+### Fluxo alternativo: Aplicar Filtros
+
+| Nº | Mensagem | Descrição |
+| :--- | :--- | :--- |
+| 13 | `aplicarFiltros()` | O ator seleciona filtros adicionais. |
+| 14 | `filtrarObras(criterios)` | O sistema aplica os filtros selecionados. |
+| 15 | `resultadosFiltrados` | A entidade retorna os resultados filtrados. |
+| 16 | `exibirListaAtualizada()` | O sistema apresenta a lista atualizada. |
+
+## 5. Fragmentos
+
+- **loop:** enquanto nenhuma obra for encontrada, o ator pode informar novos critérios de busca.
+- **opt:** a aplicação de filtros acontece somente se o ator escolher essa opção.
