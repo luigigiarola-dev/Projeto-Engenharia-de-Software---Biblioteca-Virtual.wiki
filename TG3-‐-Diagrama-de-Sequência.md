@@ -191,7 +191,7 @@ Este diagrama mostra a troca de mensagens entre o Leitor, o Bibliotecário e os 
 
 ##2. Diagrama
 
-<img width="672" height="1103" alt="UC-04 " src="https://github.com/user-attachments/assets/cadfcb97-81bd-479f-92c3-d3f16e00db2b" />
+<img width="672" height="1103" alt="UC-04 branco" src="https://github.com/user-attachments/assets/dbe29d34-6693-499d-8d93-5b88ef6e4c51" />
 
 ## 3. Participantes
 
